@@ -1,0 +1,77 @@
+@{
+    var user = Context.Session.GetObject<WebUserData>("user");
+    var cart = Context.Session.GetObject<List<CartItem>>("cart") ?? new List<CartItem>();
+    int cartCount = cart.Sum(x => x.Quantity);
+}
+
+<header class="shop-header sticky-top">
+    <nav class="navbar navbar-expand-lg bg-white border-bottom shadow-sm">
+        <div class="container">
+            <a class="navbar-brand brand-logo" asp-controller="Home" asp-action="Index">
+                <i class="bi bi-bag-heart-fill me-2"></i>HuuQu Store
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#shopNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="shopNavbar">
+                <form class="search-box mx-auto my-3 my-lg-0" method="get" asp-controller="Product" asp-action="Index">
+                    <div class="input-group">
+                        <span class="input-group-text bg-white border-end-0"><i class="bi bi-search"></i></span>
+                        <input name="searchValue"
+                               class="form-control border-start-0 border-end-0"
+                               placeholder="Tìm sản phẩm, thương hiệu..."
+                               value="@Context.Request.Query["searchValue"]" />
+                        <button type="submit" class="btn btn-primary px-3">Tìm</button>
+                    </div>
+                </form>
+
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+                    <li class="nav-item">
+                        <a class="nav-link" asp-controller="Home" asp-action="Index">Trang chủ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" asp-controller="Product" asp-action="Index">Sản phẩm</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link position-relative" asp-controller="Cart" asp-action="Index">
+                            <i class="bi bi-cart3 me-1"></i>Giỏ hàng
+                            @if (cartCount > 0)
+                            {
+                                <span class="badge rounded-pill bg-danger cart-badge">
+                                    @(cartCount > 99 ? "99+" : cartCount.ToString())
+                                </span>
+                            }
+                        </a>
+                    </li>
+
+                    @if (user == null)
+                    {
+                        <li class="nav-item">
+                            <a class="nav-link" asp-controller="Account" asp-action="Login">Đăng nhập</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="btn btn-dark btn-sm px-3" asp-controller="Account" asp-action="Register">Đăng ký</a>
+                        </li>
+                    }
+                    else
+                    {
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+                                <i class="bi bi-person-circle me-1"></i>@user.CustomerName
+                            </a>
+                            <ul class="dropdown-menu dropdown-menu-end shadow-sm">
+                                <li><a class="dropdown-item" asp-controller="Account" asp-action="Profile">Hồ sơ cá nhân</a></li>
+                                <li><a class="dropdown-item" asp-controller="Order" asp-action="History">Lịch sử đơn hàng</a></li>
+                                <li><a class="dropdown-item" asp-controller="Account" asp-action="ChangePassword">Đổi mật khẩu</a></li>
+                                <li><hr class="dropdown-divider" /></li>
+                                <li><a class="dropdown-item text-danger" asp-controller="Account" asp-action="Logout">Đăng xuất</a></li>
+                            </ul>
+                        </li>
+                    }
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>

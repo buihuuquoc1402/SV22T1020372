@@ -1,0 +1,237 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\QUOC\\Downloads\\SV22T1020372\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2A8DBE84-5B10-4208-ABE7-2C863F128976}|Applications\\SV22T1020372.Shop\\SV22T1020372.Shop.csproj|c:\\users\\quoc\\downloads\\sv22t1020372\\applications\\sv22t1020372.shop\\views\\product\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2A8DBE84-5B10-4208-ABE7-2C863F128976}|Applications\\SV22T1020372.Shop\\SV22T1020372.Shop.csproj|solutionrelative:applications\\sv22t1020372.shop\\views\\product\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A8DBE84-5B10-4208-ABE7-2C863F128976}|Applications\\SV22T1020372.Shop\\SV22T1020372.Shop.csproj|c:\\users\\quoc\\downloads\\sv22t1020372\\applications\\sv22t1020372.shop\\views\\product\\_productgrid.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2A8DBE84-5B10-4208-ABE7-2C863F128976}|Applications\\SV22T1020372.Shop\\SV22T1020372.Shop.csproj|solutionrelative:applications\\sv22t1020372.shop\\views\\product\\_productgrid.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A8DBE84-5B10-4208-ABE7-2C863F128976}|Applications\\SV22T1020372.Shop\\SV22T1020372.Shop.csproj|c:\\users\\quoc\\downloads\\sv22t1020372\\applications\\sv22t1020372.shop\\sv22t1020372.shop.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{2A8DBE84-5B10-4208-ABE7-2C863F128976}|Applications\\SV22T1020372.Shop\\SV22T1020372.Shop.csproj|solutionrelative:applications\\sv22t1020372.shop\\sv22t1020372.shop.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2308EC78-CDF4-40D1-848B-D983D0389470}|Applications\\SV22T1020372.Admin\\SV22T1020372.Admin.csproj|c:\\users\\quoc\\downloads\\sv22t1020372\\applications\\sv22t1020372.admin\\views\\employee\\changerole.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2308EC78-CDF4-40D1-848B-D983D0389470}|Applications\\SV22T1020372.Admin\\SV22T1020372.Admin.csproj|solutionrelative:applications\\sv22t1020372.admin\\views\\employee\\changerole.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2308EC78-CDF4-40D1-848B-D983D0389470}|Applications\\SV22T1020372.Admin\\SV22T1020372.Admin.csproj|c:\\users\\quoc\\downloads\\sv22t1020372\\applications\\sv22t1020372.admin\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2308EC78-CDF4-40D1-848B-D983D0389470}|Applications\\SV22T1020372.Admin\\SV22T1020372.Admin.csproj|solutionrelative:applications\\sv22t1020372.admin\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A8DBE84-5B10-4208-ABE7-2C863F128976}|Applications\\SV22T1020372.Shop\\SV22T1020372.Shop.csproj|c:\\users\\quoc\\downloads\\sv22t1020372\\applications\\sv22t1020372.shop\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2A8DBE84-5B10-4208-ABE7-2C863F128976}|Applications\\SV22T1020372.Shop\\SV22T1020372.Shop.csproj|solutionrelative:applications\\sv22t1020372.shop\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A8DBE84-5B10-4208-ABE7-2C863F128976}|Applications\\SV22T1020372.Shop\\SV22T1020372.Shop.csproj|c:\\users\\quoc\\downloads\\sv22t1020372\\applications\\sv22t1020372.shop\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A8DBE84-5B10-4208-ABE7-2C863F128976}|Applications\\SV22T1020372.Shop\\SV22T1020372.Shop.csproj|solutionrelative:applications\\sv22t1020372.shop\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A8DBE84-5B10-4208-ABE7-2C863F128976}|Applications\\SV22T1020372.Shop\\SV22T1020372.Shop.csproj|c:\\users\\quoc\\downloads\\sv22t1020372\\applications\\sv22t1020372.shop\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A8DBE84-5B10-4208-ABE7-2C863F128976}|Applications\\SV22T1020372.Shop\\SV22T1020372.Shop.csproj|solutionrelative:applications\\sv22t1020372.shop\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2308EC78-CDF4-40D1-848B-D983D0389470}|Applications\\SV22T1020372.Admin\\SV22T1020372.Admin.csproj|c:\\users\\quoc\\downloads\\sv22t1020372\\applications\\sv22t1020372.admin\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2308EC78-CDF4-40D1-848B-D983D0389470}|Applications\\SV22T1020372.Admin\\SV22T1020372.Admin.csproj|solutionrelative:applications\\sv22t1020372.admin\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A8DBE84-5B10-4208-ABE7-2C863F128976}|Applications\\SV22T1020372.Shop\\SV22T1020372.Shop.csproj|c:\\users\\quoc\\downloads\\sv22t1020372\\applications\\sv22t1020372.shop\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A8DBE84-5B10-4208-ABE7-2C863F128976}|Applications\\SV22T1020372.Shop\\SV22T1020372.Shop.csproj|solutionrelative:applications\\sv22t1020372.shop\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2308EC78-CDF4-40D1-848B-D983D0389470}|Applications\\SV22T1020372.Admin\\SV22T1020372.Admin.csproj|c:\\users\\quoc\\downloads\\sv22t1020372\\applications\\sv22t1020372.admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2308EC78-CDF4-40D1-848B-D983D0389470}|Applications\\SV22T1020372.Admin\\SV22T1020372.Admin.csproj|solutionrelative:applications\\sv22t1020372.admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2308EC78-CDF4-40D1-848B-D983D0389470}|Applications\\SV22T1020372.Admin\\SV22T1020372.Admin.csproj|c:\\users\\quoc\\downloads\\sv22t1020372\\applications\\sv22t1020372.admin\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2308EC78-CDF4-40D1-848B-D983D0389470}|Applications\\SV22T1020372.Admin\\SV22T1020372.Admin.csproj|solutionrelative:applications\\sv22t1020372.admin\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{25f7e850-ffa1-11d0-b63f-00a0c922e851}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Detail.cshtml",
+              "DocumentMoniker": "C:\\Users\\QUOC\\Downloads\\SV22T1020372\\Applications\\SV22T1020372.Shop\\Views\\Product\\Detail.cshtml",
+              "RelativeDocumentMoniker": "Applications\\SV22T1020372.Shop\\Views\\Product\\Detail.cshtml",
+              "ToolTip": "C:\\Users\\QUOC\\Downloads\\SV22T1020372\\Applications\\SV22T1020372.Shop\\Views\\Product\\Detail.cshtml",
+              "RelativeToolTip": "Applications\\SV22T1020372.Shop\\Views\\Product\\Detail.cshtml",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAAAGoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-07T10:57:17.86Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_ProductGrid.cshtml",
+              "DocumentMoniker": "C:\\Users\\QUOC\\Downloads\\SV22T1020372\\Applications\\SV22T1020372.Shop\\Views\\Product\\_ProductGrid.cshtml",
+              "RelativeDocumentMoniker": "Applications\\SV22T1020372.Shop\\Views\\Product\\_ProductGrid.cshtml",
+              "ToolTip": "C:\\Users\\QUOC\\Downloads\\SV22T1020372\\Applications\\SV22T1020372.Shop\\Views\\Product\\_ProductGrid.cshtml",
+              "RelativeToolTip": "Applications\\SV22T1020372.Shop\\Views\\Product\\_ProductGrid.cshtml",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-07T10:56:50.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ChangeRole.cshtml",
+              "DocumentMoniker": "C:\\Users\\QUOC\\Downloads\\SV22T1020372\\Applications\\SV22T1020372.Admin\\Views\\Employee\\ChangeRole.cshtml",
+              "RelativeDocumentMoniker": "Applications\\SV22T1020372.Admin\\Views\\Employee\\ChangeRole.cshtml",
+              "ToolTip": "C:\\Users\\QUOC\\Downloads\\SV22T1020372\\Applications\\SV22T1020372.Admin\\Views\\Employee\\ChangeRole.cshtml",
+              "RelativeToolTip": "Applications\\SV22T1020372.Admin\\Views\\Employee\\ChangeRole.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-07T10:35:19.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\QUOC\\Downloads\\SV22T1020372\\Applications\\SV22T1020372.Admin\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "Applications\\SV22T1020372.Admin\\Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\QUOC\\Downloads\\SV22T1020372\\Applications\\SV22T1020372.Admin\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "Applications\\SV22T1020372.Admin\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAFwBAAAAAAAAAAASwGQBAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T10:25:31.317Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\QUOC\\Downloads\\SV22T1020372\\Applications\\SV22T1020372.Shop\\Views\\Cart\\Index.cshtml",
+              "RelativeDocumentMoniker": "Applications\\SV22T1020372.Shop\\Views\\Cart\\Index.cshtml",
+              "ToolTip": "C:\\Users\\QUOC\\Downloads\\SV22T1020372\\Applications\\SV22T1020372.Shop\\Views\\Cart\\Index.cshtml",
+              "RelativeToolTip": "Applications\\SV22T1020372.Shop\\Views\\Cart\\Index.cshtml",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAqwCQAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-07T10:04:12.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\QUOC\\Downloads\\SV22T1020372\\Applications\\SV22T1020372.Shop\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "Applications\\SV22T1020372.Shop\\Controllers\\OrderController.cs",
+              "ToolTip": "C:\\Users\\QUOC\\Downloads\\SV22T1020372\\Applications\\SV22T1020372.Shop\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "Applications\\SV22T1020372.Shop\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAqwL8AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T09:03:56.443Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\QUOC\\Downloads\\SV22T1020372\\Applications\\SV22T1020372.Shop\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "Applications\\SV22T1020372.Shop\\Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\QUOC\\Downloads\\SV22T1020372\\Applications\\SV22T1020372.Shop\\Controllers\\CartController.cs",
+              "RelativeToolTip": "Applications\\SV22T1020372.Shop\\Controllers\\CartController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAzwBwAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T09:03:49.609Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\QUOC\\Downloads\\SV22T1020372\\Applications\\SV22T1020372.Shop\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Applications\\SV22T1020372.Shop\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\QUOC\\Downloads\\SV22T1020372\\Applications\\SV22T1020372.Shop\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Applications\\SV22T1020372.Shop\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAEEBAAAAAAAAAIA3wE0BAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T09:03:31.006Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SV22T1020372.Shop.csproj",
+              "DocumentMoniker": "C:\\Users\\QUOC\\Downloads\\SV22T1020372\\Applications\\SV22T1020372.Shop\\SV22T1020372.Shop.csproj",
+              "RelativeDocumentMoniker": "Applications\\SV22T1020372.Shop\\SV22T1020372.Shop.csproj",
+              "ToolTip": "C:\\Users\\QUOC\\Downloads\\SV22T1020372\\Applications\\SV22T1020372.Shop\\SV22T1020372.Shop.csproj",
+              "RelativeToolTip": "Applications\\SV22T1020372.Shop\\SV22T1020372.Shop.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-07T09:03:26.305Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\QUOC\\Downloads\\SV22T1020372\\Applications\\SV22T1020372.Admin\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Applications\\SV22T1020372.Admin\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\QUOC\\Downloads\\SV22T1020372\\Applications\\SV22T1020372.Admin\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Applications\\SV22T1020372.Admin\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAABwBAAAAAAAAAAApwA8BAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T09:03:19.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\QUOC\\Downloads\\SV22T1020372\\Applications\\SV22T1020372.Admin\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "Applications\\SV22T1020372.Admin\\Controllers\\OrderController.cs",
+              "ToolTip": "C:\\Users\\QUOC\\Downloads\\SV22T1020372\\Applications\\SV22T1020372.Admin\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "Applications\\SV22T1020372.Admin\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAAOgAAAAAAAAAAAAlwPUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T09:03:01.362Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\QUOC\\Downloads\\SV22T1020372\\Applications\\SV22T1020372.Admin\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Applications\\SV22T1020372.Admin\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\QUOC\\Downloads\\SV22T1020372\\Applications\\SV22T1020372.Admin\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Applications\\SV22T1020372.Admin\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAALcAAAAAAAAAAAAkwFQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T09:02:43.415Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

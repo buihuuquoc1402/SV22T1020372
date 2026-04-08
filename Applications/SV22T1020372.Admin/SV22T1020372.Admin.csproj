@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\Libraries\SV22T1020372.BusinessLayers\SV22T1020372.BusinessLayers.csproj" />
+    <ProjectReference Include="..\..\Libraries\SV22T1020372.Models\SV22T1020372.Models.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!--
+      Tránh biên dịch trùng các controller nằm trong folder Models.
+      Các controller thực tế đã nằm ở folder Controllers.
+    -->
+    <Compile Remove="Models\*Controller.cs" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,133 @@
+:root {
+  --bg-soft: #f6f8fc;
+  --text-main: #1f2937;
+  --primary: #2563eb;
+  --primary-dark: #1d4ed8;
+  --border-soft: #e5e7eb;
+}
+
+html {
+  font-size: 15px;
+}
+
+@media (min-width: 992px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+body {
+  background: var(--bg-soft);
+  color: var(--text-main);
+  font-family: "Inter", "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+.top-promo-bar {
+  background: linear-gradient(90deg, #0f172a 0%, #1e293b 100%);
+  color: #e2e8f0;
+  font-size: 0.85rem;
+  padding: 0.45rem 0;
+}
+
+.shop-header .navbar {
+  backdrop-filter: blur(8px);
+}
+
+.brand-logo {
+  font-weight: 800;
+  font-size: 1.35rem;
+  color: #0f172a;
+}
+
+.search-box {
+  width: min(100%, 520px);
+}
+
+.search-box .input-group-text,
+.search-box .form-control,
+.search-box .btn {
+  border-color: var(--border-soft);
+}
+
+.search-box .form-control:focus {
+  box-shadow: none;
+  border-color: #cbd5e1;
+}
+
+.shop-header .nav-link {
+  color: #374151;
+  font-weight: 500;
+}
+
+.shop-header .nav-link:hover {
+  color: var(--primary-dark);
+}
+
+.cart-badge {
+  position: absolute;
+  top: -0.25rem;
+  right: -0.6rem;
+  font-size: 0.65rem;
+}
+
+.shop-main {
+  min-height: 72vh;
+}
+
+.product-card {
+  border: 1px solid #edf0f5;
+  border-radius: 1rem;
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.12) !important;
+}
+
+.price-tag {
+  color: #dc2626;
+  font-weight: 800;
+}
+
+.alert-float {
+  position: fixed;
+  top: 88px;
+  right: 16px;
+  z-index: 1050;
+  min-width: 290px;
+}
+
+.shop-footer {
+  background: #ffffff;
+  border-top: 1px solid var(--border-soft);
+}
+
+.footer-brand {
+  font-weight: 800;
+}
+
+.footer-link {
+  color: #475569;
+  text-decoration: none;
+}
+
+.footer-link:hover {
+  color: var(--primary-dark);
+}
+
+.social-pill {
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #f1f5f9;
+  color: #334155;
+}
+
+.order-status-badge {
+  font-size: 0.85rem;
+  padding: 0.4em 0.7em;
+}
